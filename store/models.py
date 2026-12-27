@@ -13,7 +13,7 @@ class SoftDeleteModel(models.Model):
         self.deleted_at = datetime.now()
         self.save()
         
-    def hard_delete(self, *args, **kwargs):
+    def hard_delete(self):
         return super().delete()
     
     class Meta:
